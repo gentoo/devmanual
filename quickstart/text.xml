@@ -261,8 +261,8 @@ for some more complex examples.
 <p>
 Often we need to apply patches. This is done either by defining the
 <c>PATCHES</c> array in global scope or in the <c>src_prepare</c> function
-using the <c>eapply</c> helper function. To use <c>eapply</c>,
-one must use EAPI 7. Here's <c>app-misc/detox/detox-1.1.0.ebuild</c>:
+using the <c>eapply</c> helper function.
+Here's <c>app-misc/detox/detox-1.1.0.ebuild</c>:
 </p>
 
 <codesample lang="ebuild">
